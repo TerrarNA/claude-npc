@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "shapeshift",
+	"version": "${version}",
+	"name": "Shapeshift",
+	"description": "Стань чем угодно: мобом, блоком, предметом или частицей.",
+	"authors": [],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.shapeshift.Shapeshift"],
+		"client": ["dev.shapeshift.client.ShapeshiftClient"]
+	},
+	"mixins": [
+		"shapeshift.mixins.json",
+		{
+			"config": "shapeshift.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
